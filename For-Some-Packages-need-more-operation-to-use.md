@@ -1,4 +1,5 @@
 # For Some Packages need more operations to use
+
 ## Netease-Cloud-Music
 the upstream maybe giving the project soon. But It is working now. you need some more operations if you encounter problems.
 
@@ -44,8 +45,6 @@ open kcm-fcitx5 for init the config or fcitx5 may not work.
 add `.config/fcitx5/profile`
 ```
 # .config/fcitx5/profile
-
-```
 [Groups/0]
 # Group Name
 Name=Default
